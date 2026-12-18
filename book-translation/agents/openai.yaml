@@ -1,0 +1,4 @@
+interface:
+  display_name: "书籍翻译与双语电子书"
+  short_description: "通用整书翻译、原文校对、术语统一与断点续译，制作可导航的双语电子书"
+  default_prompt: "请使用 $book-translation 翻译我提供的书籍，逐段对照原文校对，并制作中文在前、原文在后的双语 EPUB。"

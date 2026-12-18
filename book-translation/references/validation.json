@@ -1,0 +1,99 @@
+{
+  "validated_on": "2026-12-09",
+  "scope": "Skill and deterministic tooling tested with an authored synthetic EPUB; not a whole-book translation quality evaluation.",
+  "skill_validation": "quick_validate.py: Skill is valid!",
+  "unit_tests": {
+    "passed": 12,
+    "failed": 0,
+    "command": "PYTHONDONTWRITEBYTECODE=1 python scripts/test_book_project.py -v"
+  },
+  "files": {
+    "scripts/book_project.py": "6b96b1e5cf19f7a2ac0d6c2c44eb2749806ff1e530ca3610e519ea3852fa5ba5",
+    "scripts/test_book_project.py": "e96f87652c75344af9ad77b5d77063d8c9d754a191cb5f7205117c5f9e06556b"
+  },
+  "fixture": {
+    "source_sha256": "b649b86df6d2a1cc8d4b43d8442e9a41c1ff75b63dde3205b27cce51c7725f7d",
+    "output_sha256": "df3485de0183a9eaef7b4a6f72715b8bd8ec9c19068d472558445db90c5cc1d6",
+    "content": [
+      "Conditional financial prose",
+      "History names and BCE date",
+      "Literary dialogue",
+      "MathML",
+      "Code",
+      "Table",
+      "Bibliography",
+      "Shared bilingual note",
+      "XHTML navigation and NCX"
+    ]
+  },
+  "epubcheck": {
+    "version": "5.4.0",
+    "fatal": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "rendering": {
+    "engine": "Local Google Chrome via Playwright; extracted output XHTML",
+    "checks": {
+      "pages": [
+        {
+          "file": "chapter.xhtml",
+          "width": 390,
+          "overflow": false,
+          "brokenImages": 0,
+          "math": 2
+        },
+        {
+          "file": "nav.xhtml",
+          "width": 390,
+          "overflow": false,
+          "brokenImages": 0,
+          "math": 0
+        },
+        {
+          "file": "chapter.xhtml",
+          "width": 900,
+          "overflow": false,
+          "brokenImages": 0,
+          "math": 2
+        },
+        {
+          "file": "nav.xhtml",
+          "width": 900,
+          "overflow": false,
+          "brokenImages": 0,
+          "math": 0
+        }
+      ],
+      "links": [
+        {
+          "kind": "toc",
+          "ok": true
+        },
+        {
+          "kind": "chinese-note",
+          "ok": true
+        },
+        {
+          "kind": "chinese-return",
+          "ok": true
+        },
+        {
+          "kind": "english-return",
+          "ok": true
+        }
+      ]
+    },
+    "screenshots_visually_inspected": [
+      "chapter.xhtml at 390 px",
+      "chapter.xhtml at 900 px",
+      "nav.xhtml at 900 px"
+    ],
+    "result": "Paragraph order, typography, formulas, table and navigation labels inspected; no clipping observed in inspected samples."
+  },
+  "limitations": [
+    "Native CLI supports reflowable EPUB plus TXT/normalized JSON bookkeeping and review HTML. Other formats require adapters.",
+    "Synthetic checks do not certify arbitrary source EPUB layouts, reader compatibility or translation quality.",
+    "Actual book projects require source-comparison review and their own full acceptance record."
+  ]
+}
